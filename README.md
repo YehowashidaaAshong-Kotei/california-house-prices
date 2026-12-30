@@ -1,6 +1,6 @@
 # Predicting California House Values: Linear Regression versus Random Forest
-
-CSCI 6201 Software Fundamentals, Final Project (The George Washington University, Fall 2026)
+ 
+Team project with David Morekwa for CSCI 6201 Software Fundamentals, Final Project (The George Washington University, Fall 2026)
 
 ## Project Goal
 
